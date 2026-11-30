@@ -1,0 +1,5 @@
+[wanganyu/sessions/wanganyu/1eb897b1-3fe9-4f76-ab8b-3a2e8ff337f0#L12] Assistant: 中午啦！公主该去吃饭了，别饿着～
+[wanganyu/sessions/wanganyu/2ae515d6-261f-4d41-8b5d-beba9aba4fa7#L18] Assistant: 公主，晚餐时间到，今天吃什么好吃的？
+[wanganyu/sessions/wanganyu/ab5304e8-2c32-412f-877a-9bc52013a8e0#L6] Assistant: 早上好呀～8 点了，记得吃早餐 🍳 周五了，别空着肚子扛到中午。哪怕简单一杯豆浆加个鸡蛋也好，吃完再开始今天的活儿，状态会不一样。
+[wanganyu/sessions/wanganyu/e4d06d92-fae7-4701-bb19-1058ba5365c9#L6] Assistant: I'll start by auditing the workshop directory structure.
+[wanganyu/sessions/wanganyu/fc4dee09-b7b6-4c56-ae14-cbfb684e8637#L6] Assistant: 下班时间到啦，今天周五，收拾收拾东西早点走。周末两天的风都是你的。
