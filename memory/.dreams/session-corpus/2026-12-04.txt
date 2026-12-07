@@ -1,0 +1,15 @@
+[wanganyu/sessions/wanganyu/2dfb1ebb-54ab-457e-84ae-d5cf9d65b084#L18] Assistant: 中午啦！公主该去吃饭了，别饿着～
+[wanganyu/sessions/wanganyu/707ebf32-b47a-44ed-9fc5-8479fa118603#L12] Assistant: 下午的散步时间到了。吃完午饭别急着坐下，在楼下走十分钟，把胃里的饭晃晃，回来也不至于脑子发沉。
+[wanganyu/sessions/wanganyu/8b3eb2be-a398-48ba-a7b2-98ab8e10adbc#L6] Assistant: 早上好，该吃早餐了。别忘了吃点东西，别空着肚子开始一天。
+[wanganyu/sessions/wanganyu/c2506d48-6561-4fc8-8443-d7caf1328f81#L18] Assistant: 下班时间到！公主该收拾东西回家啦～
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2091] User: [Image] User text: /home/cheche/.openclaw-wanganyu/.openclaw/media/inbound/88d95b39-2f7f-4f23-ad23-e79aece30655.jpg Description: Close-up of a brown supplement bottle label held in fingers. Visible text: “Daily Serving: 1 Capsule,” “Container: 60,” per capsule 75µg 
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2092] Assistant: 公主，这瓶是 D3 + K2 的组合，配比其实挺讲究，不过有个事儿得先说—— ### **这瓶已经过期了** 瓶身底部写着 **BBE 01/2026**，也就是“最佳食用期到 2026 年 1 月”。现在已经 12 月了，过期快 11 个月。软胶囊里装的是油脂类成分，过期后主要问题不是“有毒”，而是**有效成分降解、油脂可能氧化**。D3 和 K2 都是脂溶性的，稳定性本来就一般，放这么久，实际含量大概率已经打折，吃了等于白吃。建议直接换新的，别心疼这瓶。 ### **配方本身怎么读** | 成分 | 每粒含量 |
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2092] Assistant: 会削弱药效。如果是新型口服抗凝药（利伐沙班那类），影响小些，但也该先确认。 第三，**别和超高剂量维生素 A、E 一起长期大量吃**，脂溶性维生素之间会互相干扰吸收。 ### **换新的时候怎么挑** 看三个点就够了：**D3 而不是 D2**（D3 提升血清水平更有效）、**K2 标明 MK-7**、**每粒剂量别超过 2000\~4000IU**。你这瓶配方思路是对的，只是得买瓶新的、看准生产日期。60 粒装、一天一粒，正好两个月量，别囤太多，脂溶性补剂买大包装放到过期是常事。 如果公主愿意，可以告诉我你平时晒太
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2093] User: 这是保质期还是生产日期
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2094] Assistant: BBE 是**保质期**，不是生产日期。 BBE 全称 **Best Before End**，意思是“最佳食用期截止到”——`01/2026` 就是到 2026 年 1 月底之前吃掉品质最佳。英国的食品和保健品标签习惯用 BBE，和国内写的“保质期至”是一个意思。 生产日期在这瓶上没直接标。欧洲保健品常见做法是不强制标生产日期，只标 BBE 加批号（Batch No. 29520）。一般胶囊类保健品保质期是 2\~3 年，倒推一下这瓶大概是 2023 年底到 2024 年初生产的。 所以先前的判断不变：**这瓶已经
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2095] Assistant: voice_1796351411.opus
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2096] User: 这是保质期还是生产日期 这个012026 我忘记什么时候买的了
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2097] Assistant: `01/2026` 是保质期，到 2026 年 1 月底过期。不是生产日期。 判断依据很简单：BBE = Best Before End，“最佳食用期截止于”。生产日期在欧洲标签上一般写 **MFG**（manufacturing date）或者 **PROD/P**，这瓶上没有。 你说忘了什么时候买的——不用纠结这个。胶囊类保健品标准保质期通常是两到三年，从 01/2026 往前推，生产时间大概在 2023 年底到 2024 年初。也就是说这瓶在你手里至少放了两年。 如果想判断还能不能吃，掰开一粒闻一下：正常的鱼油
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2106] User: [OpenClaw exec completion] Disable automatic completion turns with tools.exec.notifyOnExit=false; check per-agent overrides. Background exec and process poll remain available.
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L2108] Assistant: voice_1796367606.opus
+[wanganyu/sessions/wanganyu/e91dadce-b55f-4161-abe8-83cf3ea9e135#L6] Assistant: 公主，六点了。晚饭别拖，先去吃点热的。 冰箱里要是有菜就随便炒两个，懒得动就点个汤面，别拿零食凑一顿。吃完跟我说一声吃了什么。

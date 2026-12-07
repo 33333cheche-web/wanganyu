@@ -1,0 +1,7 @@
+[wanganyu/sessions/wanganyu/46e65e64-8aed-4589-b90f-0fa5deaca57d#L15] Assistant: 公主！午餐时间到！犒劳一下自己！🍚
+[wanganyu/sessions/wanganyu/6a997867-0c32-4ee4-be4f-1a8ccd76c0df#L6] Assistant: 早上好呀 ☀️ 该吃早餐啦，记得给自己留点时间好好吃一顿，垫垫肚子再开始今天的忙碌～
+[wanganyu/sessions/wanganyu/bbf673d4-102c-472e-b29a-213b2b2662cb#L13] Assistant: NO_REPLYNO_REPLY
+[wanganyu/sessions/wanganyu/d996d8fc-473f-4ed1-b4e2-b14a065ead4f#L21] Assistant: 公主！该吃晚餐啦！碳水快乐！✨
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L1927] User: [OpenClaw exec completion] Disable automatic completion turns with tools.exec.notifyOnExit=false; check per-agent overrides. Background exec and process poll remain available.
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L1930] Assistant: voice_1796092206.opus
+[wanganyu/sessions/wanganyu/e878a6e3-3006-41d5-ac43-56dcda0f55a4#L12] Assistant: 公主，下班时间到啦～今天辛苦了，收拾收拾回家，别再拖了✨
