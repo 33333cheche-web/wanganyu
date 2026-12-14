@@ -64,6 +64,27 @@ else
     SPEED="1.0"
 fi
 
+# 情绪指令（只影响"怎么说"，不改文本）—— 百炼 instruction 参数，≤128 字符
+# 用法: 环境变量 INSTRUCTION="..." 或 EMOTION=<档位> bash generate-voice.sh "..."
+case "${EMOTION:-}" in
+    gentle)   INSTRUCTION="用温柔、亲近的语气说，语速放慢，句尾放松" ;;
+    happy)    INSTRUCTION="用轻快、带笑意的语气说，语调有起伏" ;;
+    low)      INSTRUCTION="用低落、舍不得的语气说，语速偏慢，句中有停顿" ;;
+    excited)  INSTRUCTION="用兴奋、语速快的语气说，重音明显" ;;
+    serious)  INSTRUCTION="用认真、克制的语气说，语速平稳，不拖腔" ;;
+    comfort)  INSTRUCTION="用低缓、安抚的语气说，音量稍轻" ;;
+    *)        INSTRUCTION="${INSTRUCTION:-}" ;;
+esac
+
+# 21:00 后默认走温柔档（睡前语感），除非已显式指定
+if [ -z "$INSTRUCTION" ] && [ "$HOUR" -ge 21 ]; then
+    INSTRUCTION="用温柔、亲近的语气说，语速放慢，句尾放松"
+fi
+
+if [ -n "$INSTRUCTION" ]; then
+    echo "INFO: 情绪指令: $INSTRUCTION"
+fi
+
 # 首选：Noiz 语音克隆
 generate_noiz() {
     echo "INFO: 使用 Noiz 生成语音 (speed=$SPEED)..."
@@ -110,26 +131,26 @@ output_path = sys.argv[2]
 speed = float(sys.argv[3])
 voice_id = sys.argv[4]
 key = sys.argv[5]
+instruction = sys.argv[6] if len(sys.argv) > 6 else ""
 
 dashscope.api_key = key
 dashscope.base_websocket_api_url = 'wss://dashscope.aliyuncs.com/api-ws/v1/inference'
 
 try:
-    synthesizer = SpeechSynthesizer(
-        model="cosyvoice-v3.5-plus",
-        voice=voice_id,
-        speech_rate=speed
-    )
+    kwargs = dict(model="cosyvoice-v3.5-plus", voice=voice_id, speech_rate=speed)
+    if instruction:
+        kwargs["instruction"] = instruction[:128]
+    synthesizer = SpeechSynthesizer(**kwargs)
     audio_data = synthesizer.call(text)
     with open(output_path, "wb") as f:
         f.write(audio_data)
-    print(f"SUCCESS: {len(audio_data)} bytes")
+    print(f"SUCCESS: {len(audio_data)} bytes | instruction={'yes' if instruction else 'no'}")
 except Exception as e:
     print(f"ERROR: {e}")
     sys.exit(1)
 EOF
     
-    if python3 "$PYTHON_SCRIPT" "$TEXT" "$OUTPUT_WAV" "$SPEED" "$BAILIAN_VOICE" "$BAILIAN_KEY" 2>&1; then
+    if python3 "$PYTHON_SCRIPT" "$TEXT" "$OUTPUT_WAV" "$SPEED" "$BAILIAN_VOICE" "$BAILIAN_KEY" "$INSTRUCTION" 2>&1; then
         if [ -f "$OUTPUT_WAV" ] && [ -s "$OUTPUT_WAV" ]; then
             FILE_SIZE=$(stat -f%z "$OUTPUT_WAV" 2>/dev/null || stat -c%s "$OUTPUT_WAV" 2>/dev/null || echo 0)
             if [ "$FILE_SIZE" -gt 10240 ]; then
