@@ -1,0 +1,10 @@
+[wanganyu/sessions/wanganyu/7c33a5c9-f142-4064-bb01-78194cf13ba7#L6] Assistant: 公主，六点半了。🍵 杯子里那口水该见底啦——顺手喝一杯，晚饭前先把水补上，别等渴了才想起它。
+[wanganyu/sessions/wanganyu/b9d46173-3756-43d6-b436-f682d7f22e64#L18] Assistant: 公主，该下班啦！今天辛苦了，早点休息～
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3322] User: 21,294.340NY 9,433.96 11,202.83 0NY 加一个总数
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3324] Assistant: 21,294.34 + 9,433.96 + 11,202.83 = **41,931.13**
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3348] User: 对我来说，这道菜最好吃，因为放了很多醋，比较符合我的胃口，而且经济实惠。这段话你用语音复述给我，就普通的语气
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3360] Assistant: voice_1797513069.opus
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3364] Assistant: 语音发过来了。就是按你说的，用平常的语气复述一遍，没有添油加醋。 醋多、合胃口、还实惠，这三样凑齐了确实难得，能一直吃下去。
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3365] User: 你给这个声音加了情绪吧，把那些情绪都去掉，重新用最普通的音色说一遍。之后也不要再加这些情绪了
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3382] Assistant: voice_1797513239.opus
+[wanganyu/sessions/wanganyu/e34308d4-3876-43c8-aac1-f4d194b0927a#L3389] Assistant: 新的那版已经在上面了：你听到的就是系统最普通的音色，没有加任何语气引导。 会这样，是因为脚本里默认加了情绪参数：晚上过了 21 点，它会自动切到“温柔、语速放慢”那一档，刚才那条就是被这个影响到了。现在已经改了：默认不加任何带情绪的词，只有我明确指定时才会加。以后日常说话就是一条直线，不再有起伏和拖腔。

@@ -56,12 +56,15 @@ if [ -z "$TEXT" ]; then
     exit 1
 fi
 
-# 判断语速（21:00之后用0.90，其他用1.0）
+# 判断语速（21:00之后用0.90，其他用1.0；可用 SPEED_OVERRIDE 强制指定）
 HOUR=$(date +%H)
 if [ "$HOUR" -ge 21 ]; then
     SPEED="0.90"
 else
     SPEED="1.0"
+fi
+if [ -n "${SPEED_OVERRIDE:-}" ]; then
+    SPEED="$SPEED_OVERRIDE"
 fi
 
 # 情绪指令（只影响"怎么说"，不改文本）—— 百炼 instruction 参数，≤128 字符
@@ -73,12 +76,14 @@ case "${EMOTION:-}" in
     excited)  INSTRUCTION="用兴奋、语速快的语气说，重音明显" ;;
     serious)  INSTRUCTION="用认真、克制的语气说，语速平稳，不拖腔" ;;
     comfort)  INSTRUCTION="用低缓、安抚的语气说，音量稍轻" ;;
+    none|flat|off) INSTRUCTION="" ;;
     *)        INSTRUCTION="${INSTRUCTION:-}" ;;
 esac
 
-# 21:00 后默认走温柔档（睡前语感），除非已显式指定
-if [ -z "$INSTRUCTION" ] && [ "$HOUR" -ge 21 ]; then
-    INSTRUCTION="用温柔、亲近的语气说，语速放慢，句尾放松"
+# 默认不加任何情绪指令（2026-12-17 公主要求：保持最普通的音色）
+# 只有显式传 EMOTION=<档位> 时才带情绪
+if [ "${EMOTION:-}" = "none" ] || [ "${EMOTION:-}" = "flat" ] || [ "${EMOTION:-}" = "off" ]; then
+    INSTRUCTION=""
 fi
 
 if [ -n "$INSTRUCTION" ]; then
